@@ -10,7 +10,7 @@ decoding what nobody has decoded yet, and turning raw logs into something you ca
 |---|---|---|
 | [**CN7 radar decode**](https://github.com/sunnypilot/opendbc/pull/541) | First decode of the Elantra CN7 front radar's object list (bus 1, 0x238–0x255): distance, lateral position, speed, class, object ID and heading. Checked against openpilot's vision lead and projected onto the camera video. | PR to sunnypilot/opendbc |
 | [**Stop Assist**](https://github.com/TheGoldenV/sunnypilot-stop-assist) | A small hook in sunnypilot's longitudinal planner for red lights and stop signs: brakes earlier and steadier, never harder than −2.5 m/s². Safety rules are tested by replaying 117 real stops on every push. | Experimental · one car |
-| [**Vis**](https://github.com/TheGoldenV/Vis) | CN7 Overlay Studio (rlog → frame-aligned telemetry → dashcam overlay: who's driving, pedals, brake pressure, steering, g-forces) and CN7 Radar Replay (radar tracks drawn on the video, in the browser). | Working |
+| [**CN7 Replay Tools**](https://github.com/TheGoldenV/cn7-replay-tools) | CN7 Overlay Studio (rlog → frame-aligned telemetry → dashcam overlay: who's driving, pedals, brake pressure, steering, g-forces) and CN7 Radar Replay (radar tracks drawn on the video, in the browser). | Working |
 
 ## 🖼️ Wall
 
