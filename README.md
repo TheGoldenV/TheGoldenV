@@ -12,6 +12,12 @@ decoding what nobody has decoded yet, and turning raw logs into something you ca
 | [**Stop Assist**](https://github.com/TheGoldenV/sunnypilot-stop-assist) | A small hook in sunnypilot's longitudinal planner for red lights and stop signs: brakes earlier and steadier, never harder than −2.5 m/s². Safety rules are tested by replaying 117 real stops on every push. | Experimental · one car |
 | [**CN7 Replay Tools**](https://github.com/TheGoldenV/cn7-replay-tools) | CN7 Overlay Studio (rlog → frame-aligned telemetry → dashcam overlay: who's driving, pedals, brake pressure, steering, g-forces) and CN7 Radar Replay (radar tracks drawn on the video, in the browser). | Working |
 
+## 🚌 Bucharest public transport
+
+| Project | What it is | Status |
+|---|---|---|
+| [**Bucharest. STB tracker**](https://github.com/TheGoldenV/Bucharest-STB-tracker) | Records every bus, tram and trolleybus from the public MO-BI feed: live map, journey planner and reports on bunching and long gaps against the timetable. Unofficial, not affiliated with STB. | Working |
+
 ## 🖼️ Wall
 
 <table>
@@ -30,6 +36,12 @@ decoding what nobody has decoded yet, and turning raw logs into something you ca
 <tr>
 <td><sub>The radar calls object #32 a <b>truck</b> at 12.7 m, and the camera agrees.</sub></td>
 <td><sub><b>Stop Assist</b> replayed open loop on a recorded stop: it brakes earlier than stock and never past −2.5 m/s².</sub></td>
+</tr>
+<tr>
+<td colspan="2"><a href="https://github.com/TheGoldenV/Bucharest-STB-tracker"><img src="assets/bucharest-bunching.png" alt="Tram line 41 in Bucharest: trams bunching up over three hours"></a></td>
+</tr>
+<tr>
+<td colspan="2"><sub><b>Bucharest. STB tracker.</b> Tram 41 on an ordinary Thursday afternoon, each line one tram: red is where they caught each other up and ran in a bunch.</sub></td>
 </tr>
 </table>
 
